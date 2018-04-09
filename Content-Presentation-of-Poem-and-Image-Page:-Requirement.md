@@ -10,6 +10,6 @@ If we build each image and poem into a JSON file, data binding could be used to 
 
 * Each poem/image page shall include (if known) a title, author, date of publication, link to original source, and content.
 * The chosen font shall be well supported across browsers and include serif/sans-serif default backup.
-* The content container shall be responsive to any browser window size.
+* The content container shall be responsive and render properly on any browser window size (using Bootstrap).
 * Each image shall include alt text to meet WCAG accessibility standards.  
 
