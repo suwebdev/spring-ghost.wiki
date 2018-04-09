@@ -1,4 +1,4 @@
-**Requirement Set Name:** Content Presentation of Poem/Image Page
+**Requirement Set Name:** Content Presentation of Poem and Image Page
 
 **Description:**
 
