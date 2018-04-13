@@ -10,5 +10,5 @@
 * The color contrast of all elements meets WCAG 2.0 AA accessibility standards at the minimum.
 * All images contain alt tags for screen readers.
 * All links contain titles for screen readers.
-* Screen magnification will be considered when designing the responsive layout design of the page.
-* All pages will be tested to ensure they meet WCAG 2.0 AA accessibility standards at the minimum.
+* Screen magnification is considered when designing the responsive layout design of the page.
+* All pages are tested to ensure they meet WCAG 2.0 AA accessibility standards at the minimum.
