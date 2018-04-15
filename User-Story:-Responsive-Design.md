@@ -2,10 +2,9 @@
 
 **Estimated Size:** size TBD
 
-** Acceptance Criteria:**
+**Acceptance Criteria:**
 
 * Use the latest version of Bootstrap column layouts across the website.
-* Breakpoint column layouts should be set at xs, sm, md, and lg.
-* All other breakpoint designs (font size, etc.) should be set with media queries at mobile (up to 576 pixels)...
-* All containers are fluid.
+* Breakpoint column layouts should be set at all screen sizes (xs, sm, md, and lg).
+* All other breakpoint designs (font size, etc.) should be set with media queries at mobile (max-width 576px), mobile landscape (min-width: 577px - max-width: 768px), tablet (min-width: 769px - max-width: 992px), desktop (min-width: 993px - max-width: 1200px), large desktop (min-width: 1201px).
 * All images are set at 100% instead of fixed pixel size.  
