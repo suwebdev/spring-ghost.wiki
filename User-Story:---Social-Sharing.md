@@ -8,3 +8,4 @@
 * For short poems (i.e., under roughly 280 chars as permitted via twitter) post the poem text and attribution.
 * For longer poems, share poem title, author, and link to page on our site. 
 * If possible, export screenshot/image of poem for sharing on Instagram.
+* *addition* Also make it possible to easily email poem from a page, button next to/with the social buttons.
