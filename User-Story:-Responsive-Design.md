@@ -1,6 +1,6 @@
 **Story:** As a designer, I want to create a content webpage that is responsive, so that a user can access it from any device.
 
-**Estimated Size:** size TBD
+**Estimated Size:** Rosa: x-small (see my sizing note)
 
 **Acceptance Criteria:**
 
