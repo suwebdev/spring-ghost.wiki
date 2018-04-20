@@ -1,6 +1,6 @@
 **Story**: As a user, I want to be able to easily search for a poem from any page I happen to be on. 
 
-**Estimated Size**: size TBD
+**Estimated Size**: Rosa: x-large (see my sizing note)
 
 **Acceptance Criteria**:
 
