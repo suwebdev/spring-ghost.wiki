@@ -1,6 +1,6 @@
 **Story**: As a user, I want to browse poetry by alphabetical listing of author or title, so that I can easily locate specific authors or poems.
 
-**Estimated Size**: size TBD
+**Estimated Size**: Rosa: small (see my sizing note)
 
 **Acceptance Criteria**:
 
