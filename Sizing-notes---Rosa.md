@@ -40,7 +40,7 @@ This week, Laura and I each formed an estimated t-shirt size (XS, S, M, L, XL) g
 * User testing
 * Could be unknown issues
 
-**Navigation: Small **
+**Navigation: Small**
 * Responsive nav menu with bootstrap
 * Up front planning integrated with several other user stories
 * A known quantity
