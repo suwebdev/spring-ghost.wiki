@@ -1,6 +1,6 @@
 **Story:** As a developer, I want to use data binding, so that I only have to build and maintain two webpages to display all poetry and image content (coming from a JSON file).
 
-**Estimated Size:** Rosa: large (see my sizing note)
+**Estimated Size:** Rosa: large (see my sizing note); Laura: large;
 
 **Acceptance Criteria:**
 
