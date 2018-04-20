@@ -1,6 +1,6 @@
 **Story**: As a user, I want to be able to sort poems by the date of their publication in order to gain a historical perspective as I browse.
 
-**Estimated Size**: Rosa: small (see my sizing note)
+**Estimated Size**: Rosa: small (see my sizing note); Laura: small; 
 
 **Acceptance Criteria**:
 
