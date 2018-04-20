@@ -1,6 +1,6 @@
 **Story:** As a user with a vision disability, I want to be able to view the website comfortably, perhaps by using assistive technology such as a screen reader, so that I can enjoy the poetry and the images on this website.
 
-**Estimated Size:** size TBD
+**Estimated Size:** Rosa: medium (see my sizing note)
 
 **Acceptance Criteria:**
 
