@@ -1,6 +1,7 @@
 **Story**: As a user who loves social media, I want to be able to share poetry with my followers/friends across my favorite social networks.
 
 **Estimated Size**: Rosa: medium (see my sizing note)
+Laura: M
 
 **Acceptance Criteria**:
 
