@@ -1,6 +1,6 @@
 **Story**: As a user, I want to easily navigate the site via the navigation menu, so that I can quickly find what I am looking for.
 
-**Estimated Size**: size TBD
+**Estimated Size**: Rosa: small (see my sizing note)
 
 **Acceptance Criteria**:
 
