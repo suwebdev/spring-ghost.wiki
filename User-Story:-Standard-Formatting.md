@@ -1,6 +1,6 @@
 **Story**: As a developer, I want to quickly upload poems or images into a standard format database, so that they are properly displayed for the user.
 
-**Estimated Size**: Rosa: medium (see my sizing note)
+**Estimated Size**: Rosa: medium (see my sizing note); Laura: medium;
 
 **Acceptance Criteria**:
 
