@@ -1,6 +1,6 @@
 **Story**: As a user, I want to be able to sign-in with my social account (Facebook, Twitter, etc) to share. I'd _also_ like to be able to create an account on the Poetry Website to save my favorite poems.
 
-**Estimated Size**: Rosa: large (see my sizing note)
+**Estimated Size**: Rosa: large (see my sizing note); Laura: large;
 
 **Acceptance Criteria**:
 
