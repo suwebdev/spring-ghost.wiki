@@ -1,6 +1,6 @@
 **Story:** As a user, I want to fill out the web form to upload correctly the first time, so that I do not waste much time or get frustrated trying to complete the form.
 
-**Estimated Size:** Rosa: medium (see my sizing note)
+**Estimated Size:** Rosa: medium (see my sizing note); Laura: large;
 
 **Acceptance Criteria:**
 
