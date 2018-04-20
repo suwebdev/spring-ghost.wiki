@@ -1,6 +1,6 @@
 **Story**: As a user, I want to be able to print, email, and link to social media accounts, so that I can easily share and distribute in paper and electronic forms.
 
-**Estimated Size**: Rosa: small (see my sizing note)
+**Estimated Size**: Rosa: small (see my sizing note); Laura: small;
 
 **Acceptance Criteria**:
 
