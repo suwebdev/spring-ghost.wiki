@@ -1,6 +1,6 @@
 # Story: As a user I would like to be able to post my own poetry.
 
-Estimated Size: size
+Estimated Size: Laura: L; 
 
 Acceptance Criteria:
 1. Have my own user log in that allows me to post my own material.
