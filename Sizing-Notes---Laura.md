@@ -1,6 +1,6 @@
 **Sizing User Stories**
 
-Notes from my conversations with Rosa
+Notes from my conversations with Rosa and sizing of stories outside of those conversations
 
 My Own Poetry: M 
 * Overlaps with login authentication
@@ -64,15 +64,16 @@ Navigation Menu: S
 
 Responsive Design: S
 * Standard web best practices should be followed for mobile-first design, some legwork around building the col’s and @media for each size, but nothing too cerebral or unknown.
+
 Search for Poems: L
 * Some overlap with other search story, but this one comes with more features.
 * What displays when search found – how many searches found display.
-** Or does box flex with how many searches returned?
+* Or does box flex with how many searches returned?
 * How to add to favorites?
-** Need to throw error if user not logged in.
+* Need to throw error if user not logged in.
 * How are search parameters built?  Can user just enter word into search bar and then any instance of word or number in title, author, poem content, etc. pulls up?  Does user need to select to search by author in order to search by author at all?
 * Are promises needed?  Based on how we host JSON file (does it come with app or do we use GET/POST)?
-** Also how does sort of results work?  JS needs to be built into different buttons? (Sort by date (earliest) or (latest)).
+* Also how does sort of results work?  JS needs to be built into different buttons? (Sort by date (earliest) or (latest)).
 * This could turn into a central feature of the website/app.
 
 Standard Formatting Template: M
