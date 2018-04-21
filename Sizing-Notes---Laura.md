@@ -2,6 +2,27 @@
 
 Notes from my conversations with Rosa
 
+My Own Poetry: M 
+* Overlaps with login authentication
+* Needs login error – you must be logged in to access this feature
+* What does login success webpage look like?  Different from home page (this could bump it up to an L)?
+* Security layers needed to protect poetry from being edited by random people?
+
+Search by Author: M
+* Overlaps with Browse by Author Title (used the same sizing criteria)
+* Filters need to be built
+* Also errors for when nothing is found
+* Need to return Unknown for anonymous poetry/images
+
+Sharing: M
+* Overlaps with Social Sharing, which we sized at an M
+* New layer of email could potentially bump this up to an L, depending on existing layers of email verification to send from the website (if not already built in)
+
+Unlimited Access: XS
+* Functionality should already be built in to website based on already established criteria 
+* Text of poetry should be accessible to screen readers (see Accessibility)
+* Limitation only occurs within the user’s ISP 
+
 Social Sharing: M
 * Custom JS might be needed to differentiate between strings with <= 240 characters (Twitter post) and strings with more (truncated).
 * Login information/verification needed (with errors).
