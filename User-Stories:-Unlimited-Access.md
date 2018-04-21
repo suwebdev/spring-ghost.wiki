@@ -1,6 +1,6 @@
 # Story: As a user I want unlimited access to all recorded poems.
 
-Estimated Size: size
+Estimated Size: Laura: x-small; 
 
 Acceptance Criteria:
 
