@@ -1,6 +1,6 @@
 # Story: As a user I would like to be able to be able to share my favorite poems.
 
-Estimated Size: size
+Estimated Size: Laura: medium; 
 
 Acceptance Criteria:
 
